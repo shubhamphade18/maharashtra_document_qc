@@ -1,0 +1,22 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+
+input/
+output/
+reference excel/
+
+*.pem
+*.key
+*.pfx
+*.cer
+*.xlsx
+*.xlsb
+*.zip
