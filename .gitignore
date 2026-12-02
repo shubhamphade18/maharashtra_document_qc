@@ -1,0 +1,24 @@
+cat > .gitignore <<'EOF'
+.env
+.env.*
+.dist/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.xlsx
+*.xlsb
+*.zip
+*.pdf
+*.json
+*.jsonl
+*.log
+*.pem
+*.key
+test_*.py
+Input/
+Output/
+input/
+output/
+cache/
+EOF
